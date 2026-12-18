@@ -52,6 +52,12 @@ class are detoured around the outside of the diagram.
 This is not a full PlantUML implementation. Content outside the markers and
 unsupported syntax are reported instead of being silently ignored.
 
+## Use of artificial intelligence
+
+AI assistance was used during development to review code, suggest tests, and
+improve documentation. The converter does not use AI models or services at
+runtime and does not send diagrams to external services.
+
 ## Tests
 
 The test suite covers parsing, XML serialization, Dia relationship types,
